@@ -45,7 +45,7 @@
         "vitest": "^5.1.1"
     },
     "overrides": {
-        "minimatch": "^11.0.3"
+        "minimatch": "^11.0.10"
     },
     "allowScripts": {
         "cypress@16.2.1": true
