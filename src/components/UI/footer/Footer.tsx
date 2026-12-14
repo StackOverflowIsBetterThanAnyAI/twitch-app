@@ -10,8 +10,7 @@ const Footer = () => {
                 className="flex flex-wrap justify-center m-auto"
                 data-testid="footer-content"
             >
-                Copyright &#169; {year} Michael Münzenhofer. All Rights
-                Reserved.
+                Copyright &#169; {year} Michael Münzenhofer. MIT License.
                 <a
                     href="https://github.com/StackOverflowIsBetterThanAnyAI/twitch-app"
                     target="_blank"
