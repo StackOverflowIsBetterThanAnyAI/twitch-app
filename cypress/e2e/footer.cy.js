@@ -19,7 +19,7 @@ describe('twitch-app contains footer', () => {
         cy.get('[data-testid="footer-content"]')
             .should(
                 'contain.text',
-                'Copyright © 2026 Michael Münzenhofer. All Rights Reserved.MIT License.'
+                'Copyright © 2026 Michael Münzenhofer. MIT License.GitHub Repository'
             )
             .should('contain.text', 'GitHub Repository')
 
